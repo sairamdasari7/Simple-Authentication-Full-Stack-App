@@ -1,0 +1,114 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container for all forms and dashboard */
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Buttons */
+button {
+  background: #6a5cff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #574ae2;
+}
+
+/* Links (like Register/Login toggle) */
+button.link-btn {
+  background: none;
+  color: #6a5cff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+p {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Dashboard welcome */
+.welcome {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* ✅ Responsive design */
+
+/* Small devices (phones) */
+@media (max-width: 600px) {
+  .container {
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 16px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, button {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .container {
+    max-width: 500px;
+  }
+}
+
+/* Large devices (desktops) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .container {
+    max-width: 600px;
+  }
+}
+
+/* Extra large devices (big monitors) */
+@media (min-width: 1441px) {
+  .container {
+    max-width: 700px;
+  }
+}
